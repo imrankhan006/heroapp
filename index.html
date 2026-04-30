@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LifeStyle Hero Privacy Policy</title>
+    <meta name="description" content="Privacy Policy for the LifeStyle Hero Android application." />
+    <style>
+        :root {
+            color-scheme: light dark;
+            --bg: #0f172a;
+            --card: #111827;
+            --surface: #ffffff;
+            --text: #e5e7eb;
+            --text-light: #1f2937;
+            --muted: #94a3b8;
+            --line: rgba(148, 163, 184, 0.22);
+            --accent: #22c55e;
+            --accent-soft: rgba(34, 197, 94, 0.12);
+            --max: 920px;
+        }
+
+        @media (prefers-color-scheme: light) {
+            :root {
+                --bg: #f8fafc;
+                --card: #ffffff;
+                --surface: #ffffff;
+                --text: #0f172a;
+                --text-light: #0f172a;
+                --muted: #475569;
+                --line: rgba(15, 23, 42, 0.10);
+                --accent-soft: rgba(34, 197, 94, 0.08);
+            }
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+            background: linear-gradient(180deg, var(--bg), #020617 100%);
+            color: var(--text);
+            line-height: 1.7;
+        }
+
+        @media (prefers-color-scheme: light) {
+            body {
+                background: linear-gradient(180deg, #f8fafc, #eef2ff 100%);
+            }
+        }
+
+        .wrap {
+            max-width: var(--max);
+            margin: 0 auto;
+            padding: 32px 20px 64px;
+        }
+
+        .hero,
+        .card {
+            background: color-mix(in srgb, var(--card) 92%, transparent);
+            border: 1px solid var(--line);
+            border-radius: 22px;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.18);
+        }
+
+        .hero {
+            padding: 32px;
+            margin-bottom: 20px;
+        }
+
+        .eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 8px 12px;
+            border-radius: 999px;
+            background: var(--accent-soft);
+            color: var(--accent);
+            font-weight: 700;
+            font-size: 0.92rem;
+            margin-bottom: 14px;
+        }
+
+        h1 {
+            margin: 0 0 8px;
+            font-size: clamp(2rem, 4vw, 3rem);
+            line-height: 1.15;
+        }
+
+        h2 {
+            margin-top: 0;
+            margin-bottom: 12px;
+            font-size: 1.4rem;
+        }
+
+        p,
+        li {
+            color: var(--text);
+        }
+
+        .muted,
+        .meta,
+        .toc a,
+        footer {
+            color: var(--muted);
+        }
+
+        .meta {
+            margin-top: 8px;
+            font-size: 0.98rem;
+        }
+
+        .grid {
+            display: grid;
+            gap: 18px;
+        }
+
+        .toc {
+            padding: 22px 24px;
+        }
+
+        .toc ol {
+            margin: 12px 0 0;
+            padding-left: 20px;
+            columns: 2;
+            column-gap: 32px;
+        }
+
+        .toc li {
+            margin-bottom: 8px;
+            break-inside: avoid;
+        }
+
+        .toc a {
+            text-decoration: none;
+        }
+
+        .toc a:hover {
+            color: var(--accent);
+        }
+
+        .section {
+            padding: 26px 24px;
+        }
+
+        .section + .section {
+            margin-top: 18px;
+        }
+
+        ul {
+            padding-left: 20px;
+            margin: 10px 0 0;
+        }
+
+        .note {
+            border-left: 4px solid var(--accent);
+            background: var(--accent-soft);
+            padding: 14px 16px;
+            border-radius: 14px;
+            margin-top: 14px;
+        }
+
+        code {
+            font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+            background: rgba(148, 163, 184, 0.12);
+            padding: 2px 6px;
+            border-radius: 8px;
+            font-size: 0.95em;
+        }
+
+        a {
+            color: var(--accent);
+        }
+
+        footer {
+            text-align: center;
+            font-size: 0.94rem;
+            margin-top: 24px;
+        }
+
+        @media (max-width: 720px) {
+            .hero,
+            .section,
+            .toc {
+                padding: 22px 18px;
+                border-radius: 18px;
+            }
+
+            .toc ol {
+                columns: 1;
+            }
+        }
+    </style>
+</head>
+<body>
+    <main class="wrap">
+        <section class="hero">
+            <div class="eyebrow">Privacy Policy</div>
+            <h1>LifeStyle Hero</h1>
+            <p class="muted">
+                This Privacy Policy explains how the LifeStyle Hero Android app collects, uses, stores,
+                and shares information when you use the app.
+            </p>
+            <p class="meta"><strong>Last updated:</strong> May 1, 2026</p>
+        </section>
+
+        <section class="card toc" aria-labelledby="toc-title">
+            <h2 id="toc-title">Contents</h2>
+            <ol>
+                <li><a href="#overview">Overview</a></li>
+                <li><a href="#data-we-collect">Information We Collect</a></li>
+                <li><a href="#how-we-use">How We Use Information</a></li>
+                <li><a href="#device-storage">Storage on Your Device</a></li>
+                <li><a href="#notifications">Notifications and Reminders</a></li>
+                <li><a href="#backups">Backups</a></li>
+                <li><a href="#ads">Advertising</a></li>
+                <li><a href="#analytics">Analytics</a></li>
+                <li><a href="#billing">Purchases and Billing</a></li>
+                <li><a href="#sharing">Sharing of Information</a></li>
+                <li><a href="#retention">Data Retention</a></li>
+                <li><a href="#choices">Your Choices</a></li>
+                <li><a href="#children">Children's Privacy</a></li>
+                <li><a href="#security">Security</a></li>
+                <li><a href="#changes">Changes to This Policy</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ol>
+        </section>
+
+        <section id="overview" class="card section">
+            <h2>1. Overview</h2>
+            <p>
+                LifeStyle Hero is a lifestyle routine and wellness app that helps users track daily tasks,
+                routines, reminders, progress, habits, hydration, nutrition, skincare activities, and in-app features.
+                Most app data is stored locally on your device.
+            </p>
+            <div class="note">
+                This app is not intended to provide medical advice, diagnosis, or treatment.
+            </div>
+        </section>
+
+        <section id="data-we-collect" class="card section">
+            <h2>2. Information We Collect</h2>
+            <p>The app may collect or process the following categories of information:</p>
+            <ul>
+                <li><strong>Profile information you enter:</strong> such as your name, age, gender, and weight.</li>
+                <li><strong>Routine and progress data:</strong> mode progress, completed tasks, missed tasks, streaks, points, badges, habits, water tracking, nutrition selections, skincare checklist data, and settings.</li>
+                <li><strong>Notification preferences:</strong> task reminder settings, water reminder settings, vibration/sound preferences, and completion window settings.</li>
+                <li><strong>Purchase-related status:</strong> information needed to determine whether premium products have been purchased or restored through Google Play Billing.</li>
+                <li><strong>Advertising and analytics data:</strong> limited technical and usage data may be collected by third-party SDK providers such as Google AdMob and Firebase Analytics.</li>
+                <li><strong>Device and app diagnostics:</strong> information such as device identifiers, approximate IP-based location, app interaction events, crash/diagnostic signals, or ad performance data may be processed by integrated third-party services according to their own policies.</li>
+            </ul>
+        </section>
+
+        <section id="how-we-use" class="card section">
+            <h2>3. How We Use Information</h2>
+            <p>We use information processed by the app to:</p>
+            <ul>
+                <li>create and maintain your user profile;</li>
+                <li>save your daily progress and routine state;</li>
+                <li>unlock features, modes, rewards, and achievements;</li>
+                <li>send local reminders and daily summary notifications;</li>
+                <li>support backups and restores initiated from within the app;</li>
+                <li>show advertisements;</li>
+                <li>measure app performance and product usage; and</li>
+                <li>support purchases and restore purchased entitlements.</li>
+            </ul>
+        </section>
+
+        <section id="device-storage" class="card section">
+            <h2>4. Storage on Your Device</h2>
+            <p>
+                LifeStyle Hero stores most of your information locally on your device using app preferences and local app storage.
+                This includes profile data, app settings, feature state, routine progress, and related activity information.
+            </p>
+            <p>
+                The app may also rely on Android system backup behavior if supported by your device and Google account settings.
+            </p>
+        </section>
+
+        <section id="notifications" class="card section">
+            <h2>5. Notifications and Reminders</h2>
+            <p>
+                The app can send local notifications for scheduled tasks, hydration reminders, and daily summaries.
+                To do this, the app may request notification permission from your device.
+            </p>
+            <p>
+                Notification content is generated from your task schedule and settings stored on your device.
+            </p>
+        </section>
+
+        <section id="backups" class="card section">
+            <h2>6. Backups</h2>
+            <p>
+                The app includes an optional backup and restore feature. When you use this feature,
+                the app creates a backup file in the app's internal storage containing app data such as profile,
+                progress, settings, rewards, feature unlock state, hydration data, nutrition data, skincare data,
+                habits, summaries, and related app preferences.
+            </p>
+            <p>
+                You control whether to create or restore these backups from within the app.
+            </p>
+        </section>
+
+        <section id="ads" class="card section">
+            <h2>7. Advertising</h2>
+            <p>
+                LifeStyle Hero uses Google Mobile Ads (AdMob) to display ads. AdMob may collect or receive information such as:
+            </p>
+            <ul>
+                <li>device identifiers and advertising identifiers;</li>
+                <li>IP address and basic device/network information;</li>
+                <li>ad interaction data, diagnostics, and performance information; and</li>
+                <li>other information described in Google's advertising privacy documentation.</li>
+            </ul>
+            <p>
+                Ad processing is governed by Google's own privacy policies and technologies.
+                Learn more at
+                <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a>.
+            </p>
+        </section>
+
+        <section id="analytics" class="card section">
+            <h2>8. Analytics</h2>
+            <p>
+                The app includes Firebase Analytics dependencies. If analytics is enabled in a published build,
+                Firebase may collect app usage events, engagement information, device metadata, and diagnostics to help improve the app.
+            </p>
+            <p>
+                Firebase privacy information is available at
+                <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">https://firebase.google.com/support/privacy</a>.
+            </p>
+        </section>
+
+        <section id="billing" class="card section">
+            <h2>9. Purchases and Billing</h2>
+            <p>
+                If you buy premium features, payments are processed by Google Play Billing, not directly by LifeStyle Hero.
+                The app may receive limited purchase status information such as whether a product was purchased, restored,
+                or acknowledged so premium access can be granted.
+            </p>
+            <p>
+                We do not receive your full payment card details through the app.
+            </p>
+        </section>
+
+        <section id="sharing" class="card section">
+            <h2>10. Sharing of Information</h2>
+            <p>
+                Most of your app data stays on your device unless third-party services process technical information as part of their SDK functionality.
+            </p>
+            <p>Information may be shared with or processed by:</p>
+            <ul>
+                <li>Google AdMob for ad delivery and measurement;</li>
+                <li>Google Firebase Analytics, if enabled, for analytics and app improvement; and</li>
+                <li>Google Play Billing for purchase processing and entitlement restoration.</li>
+            </ul>
+            <p>
+                We do not state that we sell your personal information.
+            </p>
+        </section>
+
+        <section id="retention" class="card section">
+            <h2>11. Data Retention</h2>
+            <p>
+                Data stored locally by the app remains on your device until you delete it, clear app data,
+                uninstall the app, reset progress, remove your profile, or overwrite it through restore operations.
+            </p>
+            <p>
+                Retention periods for third-party services are governed by those providers' own policies.
+            </p>
+        </section>
+
+        <section id="choices" class="card section">
+            <h2>12. Your Choices</h2>
+            <p>You can generally control your data by:</p>
+            <ul>
+                <li>editing or clearing your profile in the app;</li>
+                <li>resetting progress and local state;</li>
+                <li>changing notification preferences on your device and in the app;</li>
+                <li>choosing whether to create or restore local backups;</li>
+                <li>resetting or limiting ad personalization through your Google or Android settings where available; and</li>
+                <li>uninstalling the app.</li>
+            </ul>
+        </section>
+
+        <section id="children" class="card section">
+            <h2>13. Children's Privacy</h2>
+            <p>
+                LifeStyle Hero is not directed to children under 13. If you believe a child has provided personal information through the app,
+                please contact the app publisher using the contact method listed in the store listing or repository associated with the app.
+            </p>
+        </section>
+
+        <section id="security" class="card section">
+            <h2>14. Security</h2>
+            <p>
+                Reasonable efforts are made to store app data using standard Android app storage mechanisms.
+                However, no method of storage or transmission can be guaranteed to be completely secure.
+            </p>
+        </section>
+
+        <section id="changes" class="card section">
+            <h2>15. Changes to This Policy</h2>
+            <p>
+                This Privacy Policy may be updated from time to time. If it is updated, the revised version will be posted at this page,
+                and the "Last updated" date will be changed.
+            </p>
+        </section>
+
+        <section id="contact" class="card section">
+            <h2>16. Contact</h2>
+            <p>
+                For privacy-related questions or requests, please contact the app publisher using the contact details provided in the app's
+                Google Play listing or the public GitHub repository where this policy is published.
+            </p>
+            <div class="note">
+                If you want a direct contact email on this page, imran9677485006@gmail.com.
+            </div>
+        </section>
+
+        <footer>
+            Privacy Policy for <strong>LifeStyle Hero</strong> &middot; GitHub Pages ready
+        </footer>
+    </main>
+</body>
+</html>
+
